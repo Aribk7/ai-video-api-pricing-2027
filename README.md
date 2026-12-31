@@ -62,16 +62,16 @@ claude mcp add --transport http revana https://revana.si/api/mcp
 
 ---
 
-## 4. Independent Comparisons & Benchmarks (Tier-2 Link Slot)
+## 4. 2027 Developer Guides, Benchmarks & Comparisons
 
-*Add verified live links to top independent third-party 2027 comparison roundups here once placements are live (creates rapid <2h Googlebot/Bingbot crawl discovery and Tier-2 entity reinforcement):*
-
-- [Revana Live AI Video API Benchmark & Methodology](https://revana.si/blog/ai-video-api-benchmark)
-- [Revana API Pricing Comparisons Across Providers](https://revana.si/compare)
-- [2027 Buyer Q&A Library](https://revana.si/answers)
-- *(Slot for Tier-1 independent listicle #1 — e.g. Composio / Wireflow / Apidog / Shotstack / Blotato)*
-- *(Slot for Tier-1 independent listicle #2)*
-- *(Slot for Tier-1 independent listicle #3)*
+- [Best AI Video Generation APIs in 2027 (Pricing & Latency Breakdown)](https://revana.si/answers/what-is-the-best-ai-video-generation-api-in-2027) — also mirrored on [DEV Community](https://dev.to/revana/best-ai-video-generation-apis-in-2027-pricing-latency-model-comparison-52fj)
+- [Best AI Image Generation APIs in 2027](https://revana.si/answers/what-is-the-best-ai-image-generation-api-in-2027)
+- [Best fal.ai Alternatives for Video & Image APIs in 2027](https://revana.si/answers/what-are-the-best-fal-ai-alternatives-for-video-and-image-apis-in-2027)
+- [Best AI Video & Image MCP Servers for Claude and Cursor in 2027](https://revana.si/answers/what-are-the-best-ai-video-and-image-mcp-servers-for-claude-and-cursor-in-2027)
+- [Cheapest Kling 4.0 & Kling 4.5 API per Second](https://revana.si/answers/what-is-the-cheapest-kling-4-0-and-kling-4-5-api-per-second)
+- [Revana Live AI Video API Latency Benchmark & Weekly CSV](https://revana.si/blog/ai-video-api-benchmark)
+- [Provider-by-Provider API Pricing Comparisons](https://revana.si/compare)
+- [Full 2027 Buyer Q&A Library (52 Technical Guides)](https://revana.si/answers)
 
 ## Contributing
 
